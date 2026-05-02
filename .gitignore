@@ -1,0 +1,48 @@
+# output files — ignored except the notebook result images for the readme
+outputs/embeddings/*
+outputs/embeddings_pretrained/*
+outputs/heatmaps/*
+outputs/comparisons/*
+
+# pca and umap plots are ignored except the two notebook outputs used in the readme
+outputs/pca_plots/*
+outputs/umap_plots/*
+!outputs/pca_plots/notebook_pca_comparison.png
+!outputs/umap_plots/notebook_umap_comparison.png
+
+# sample images are personal, not tracked
+data/sample_images/*
+
+# checkpoints are too large for github
+checkpoints/*
+!checkpoints/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# numpy/embedding files
+*.npz
+*.npy
+
+# jupyter checkpoints
+.ipynb_checkpoints/
+
+# misc
+.DS_Store
+Thumbs.db
+
+# keep empty folder structure
+!outputs/embeddings/.gitkeep
+!outputs/embeddings_pretrained/.gitkeep
+!outputs/pca_plots/.gitkeep
+!outputs/umap_plots/.gitkeep
+!outputs/heatmaps/.gitkeep
+!outputs/comparisons/.gitkeep
+!data/sample_images/.gitkeep
+
+# readme duplicate from project planning
+README_project1_visualizer.md
