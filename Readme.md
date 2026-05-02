@@ -1,6 +1,6 @@
 # I-JEPA Feature Visualizer
 
-This project explores what a self-supervised vision model actually learns — without
+This project explores what a self-supervised vision model actually learns,  without
 any labels, any contrastive pairs, or any downstream task. We load Meta's pretrained
 I-JEPA (Image Joint Embedding Predictive Architecture) encoder, extract patch-level
 representations, and visualize them in a few different ways to understand what the
@@ -8,7 +8,7 @@ model has learned to represent.
 
 The core question we are trying to answer is simple: if you train a model by predicting
 representations instead of pixels, does it learn anything semantically meaningful?
-The answer, based on what we see here, is yes — and the difference from random
+The answer, based on what we see here, is yes, and the difference from random
 initialization is striking.
 
 ---
@@ -19,7 +19,7 @@ I-JEPA was introduced by Assran et al. (2023) and trained with a deceptively sim
 objective: given some visible patches of an image, predict the *representations* of
 the masked patches using a context encoder and a lightweight predictor. Crucially,
 the target representations come from an exponential moving average (EMA) copy of the
-encoder — never from raw pixels. This forces the model to learn high-level structure
+encoder, never from raw pixels. This forces the model to learn high-level structure
 rather than memorizing textures.
 
 The architecture is a standard ViT (Vision Transformer). We use the ViT-H/14 variant
@@ -87,7 +87,7 @@ direct visualization of what pretraining actually adds. Output goes to
 
 ## Quantitative Result
 
-Beyond the visualizations, we measure **embedding isotropy** — how uniformly spread
+Beyond the visualizations, we measure **embedding isotropy** - how uniformly spread
 the representations are in high-dimensional space. Average pairwise cosine similarity
 is a simple proxy: lower means more spread, which means richer representations.
 
