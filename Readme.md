@@ -66,7 +66,7 @@ cluster together even when they look different at the pixel level. Output goes t
 `outputs/umap_plots/`.
 
 The plot below shows random init (left) vs I-JEPA (right). With I-JEPA, the three F1
-cars (different teams, colors, backgrounds) cluster together in the bottom left — the
+cars (different teams, colors, backgrounds) cluster together in the bottom left - the
 model grouped them by what they are, not what they look like pixel-by-pixel. Trees
 and kitchens form their own separate groups.
 
